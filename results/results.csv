@@ -1,0 +1,10 @@
+model,pretty,arch,input,params,params_h,test_acc,best_val_acc,time_per_epoch_s,epochs
+resnet18,ResNet-18 (from scratch),CNN + Skip connections,32,11173962,11.2M,91.53,92.14,6.6,20
+vit_small,ViT-Small (from scratch),Transformer,32,1205898,1.2M,78.09,79.04,5.6,40
+alexnet,AlexNet (from scratch),CNN,224,57044810,57.0M,81.19,81.86,15.1,10
+alexnet_lrn,AlexNet + LRN (from scratch),CNN,224,57044810,57.0M,76.14,76.3,17.9,10
+resnet18_pretrained,ResNet-18 (pretrained),CNN + Skip connections,224,11181642,11.2M,95.66,96.06,21.5,15
+alexnet_pretrained,AlexNet (pretrained),CNN,224,57044810,57.0M,92.4,92.74,14.7,15
+googlenet,GoogLeNet (from scratch),CNN + Inception,224,10636286,10.6M,92.87,93.12,40.1,25
+googlenet_pretrained,GoogLeNet (pretrained),CNN + Inception,224,5610154,5.6M,95.63,96.26,27.0,15
+vit_b16_pretrained,"ViT-B/16 (pretrained, fine-tuned)",Transformer,224,85806346,85.8M,98.23,98.32,111.7,15
